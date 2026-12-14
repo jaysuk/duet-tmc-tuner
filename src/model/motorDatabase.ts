@@ -22,7 +22,7 @@ export interface MotorSpec {
 	stepsPerRev: number;
 }
 
-/** 203 motors, compiled from manufacturer datasheets. */
+/** 210 motors, compiled from manufacturer datasheets. */
 export const MOTOR_DATABASE: ReadonlyArray<MotorSpec> = [
 	{ id: "act-17hs4417", vendor: "ACT", resistance: 1.5, inductance: 0.0028, holdingTorque: 0.4, maxCurrent: 1.7, stepsPerRev: 200 },
 	{ id: "biqu-35BYGF0713-A-10HZT", vendor: "BIQU", resistance: 2.3, inductance: 0.002, holdingTorque: 0.11, maxCurrent: 1.5, stepsPerRev: 200 },
@@ -33,6 +33,7 @@ export const MOTOR_DATABASE: ReadonlyArray<MotorSpec> = [
 	{ id: "bondtech-acc04stm41213", vendor: "Bondtech", resistance: 2.1, inductance: 0.0015, holdingTorque: 0.09, maxCurrent: 1, stepsPerRev: 200 },
 	{ id: "bozu-42SHDC3025-24B", vendor: "Bozu", resistance: 4.4, inductance: 0.00697, holdingTorque: 0.4, maxCurrent: 0.9, stepsPerRev: 200 },
 	{ id: "BTT-17H4401S", vendor: "BTT", resistance: 2.4, inductance: 0.0037, holdingTorque: 0.42, maxCurrent: 1.5, stepsPerRev: 200 },
+	{ id: "busheng-17hd40005-22b", vendor: "Busheng", resistance: 1.6, inductance: 0.0038, holdingTorque: 0.42, maxCurrent: 1.5, stepsPerRev: 200 },
 	{ id: "cloudray-17CS07A-180E", vendor: "Cloudray", resistance: 1.94, inductance: 0.00496, holdingTorque: 0.71, maxCurrent: 1.8, stepsPerRev: 200 },
 	{ id: "BJ42D09-20V02", vendor: "Creality", resistance: 1.75, inductance: 0.003, holdingTorque: 0.15, maxCurrent: 0.84, stepsPerRev: 200 },
 	{ id: "BJ42D22-23V01", vendor: "Creality", resistance: 2.8, inductance: 0.0069, holdingTorque: 0.37, maxCurrent: 1, stepsPerRev: 200 },
@@ -72,6 +73,7 @@ export const MOTOR_DATABASE: ReadonlyArray<MotorSpec> = [
 	{ id: "kingroon-kp3s-42-23-titan", vendor: "Kingroon", resistance: 4, inductance: 0.004, holdingTorque: 0.13, maxCurrent: 1, stepsPerRev: 200 },
 	{ id: "kingroon-kp3s-42-40", vendor: "Kingroon", resistance: 2.4, inductance: 0.0037, holdingTorque: 0.42, maxCurrent: 1.5, stepsPerRev: 200 },
 	{ id: "kingroon-kp3s-4232-b01943", vendor: "Kingroon", resistance: 5.6, inductance: 0.008, holdingTorque: 0.36, maxCurrent: 1, stepsPerRev: 200 },
+	{ id: "ldo-35sth26-0404ah", vendor: "LDO", resistance: 27, inductance: 0.03, holdingTorque: 0.1, maxCurrent: 0.4, stepsPerRev: 200 },
 	{ id: "ldo-35sth42-0504ah", vendor: "LDO", resistance: 13.5, inductance: 0.016, holdingTorque: 0.165, maxCurrent: 0.5, stepsPerRev: 200 },
 	{ id: "ldo-35sth48-1684ah", vendor: "LDO", resistance: 1.65, inductance: 0.0028, holdingTorque: 0.4, maxCurrent: 1.68, stepsPerRev: 200 },
 	{ id: "ldo-35sth52-1504ah", vendor: "LDO", resistance: 2.8, inductance: 0.0038, holdingTorque: 0.37, maxCurrent: 1.5, stepsPerRev: 200 },
@@ -184,12 +186,14 @@ export const MOTOR_DATABASE: ReadonlyArray<MotorSpec> = [
 	{ id: "siboor-42sth40-2004a", vendor: "Siboor", resistance: 1.1, inductance: 0.0026, holdingTorque: 0.45, maxCurrent: 2, stepsPerRev: 200 },
 	{ id: "siboor-42sth48-2504(s45)", vendor: "Siboor", resistance: 0.9, inductance: 0.0016, holdingTorque: 0.6, maxCurrent: 2.5, stepsPerRev: 200 },
 	{ id: "23hs30-2804s-sg30", vendor: "StepperOnline", resistance: 1.13, inductance: 0.0054, holdingTorque: 1.89, maxCurrent: 2.8, stepsPerRev: 200 },
+	{ id: "23hs30-3004s", vendor: "StepperOnline", resistance: 1.13, inductance: 0.0048, holdingTorque: 1.89, maxCurrent: 3, stepsPerRev: 200 },
 	{ id: "omc-14hr07-1004vrn", vendor: "StepperOnline", resistance: 3.9, inductance: 0.002, holdingTorque: 0.09, maxCurrent: 1, stepsPerRev: 400 },
 	{ id: "omc-14hs10-0404s", vendor: "StepperOnline", resistance: 30, inductance: 0.03, holdingTorque: 0.14, maxCurrent: 0.4, stepsPerRev: 200 },
 	{ id: "omc-14hs11-1004s", vendor: "StepperOnline", resistance: 3.5, inductance: 0.0035, holdingTorque: 0.125, maxCurrent: 1, stepsPerRev: 200 },
 	{ id: "omc-14hs17-0504s", vendor: "StepperOnline", resistance: 15, inductance: 0.026, holdingTorque: 0.23, maxCurrent: 0.5, stepsPerRev: 200 },
 	{ id: "omc-14hs20-1504s", vendor: "StepperOnline", resistance: 2.8, inductance: 0.0038, holdingTorque: 0.4, maxCurrent: 1.5, stepsPerRev: 200 },
 	{ id: "omc-14hs20-1504s-c19", vendor: "StepperOnline", resistance: 2, inductance: 0.0028, holdingTorque: 0.4, maxCurrent: 1.5, stepsPerRev: 200 },
+	{ id: "omc-14re07-1004vrn", vendor: "StepperOnline", resistance: 3.9, inductance: 0.0025, holdingTorque: 0.08, maxCurrent: 1, stepsPerRev: 400 },
 	{ id: "omc-14re08-1004s-h", vendor: "StepperOnline", resistance: 2.1, inductance: 0.0011, holdingTorque: 0.1, maxCurrent: 1, stepsPerRev: 200 },
 	{ id: "omc-17he08-1004s", vendor: "StepperOnline", resistance: 3.6, inductance: 0.004, holdingTorque: 0.17, maxCurrent: 1, stepsPerRev: 200 },
 	{ id: "omc-17he12-1204s", vendor: "StepperOnline", resistance: 2.5, inductance: 0.0033, holdingTorque: 0.26, maxCurrent: 1.2, stepsPerRev: 200 },
@@ -205,7 +209,9 @@ export const MOTOR_DATABASE: ReadonlyArray<MotorSpec> = [
 	{ id: "omc-17hs16-2004s1", vendor: "StepperOnline", resistance: 1.1, inductance: 0.0026, holdingTorque: 0.45, maxCurrent: 2, stepsPerRev: 200 },
 	{ id: "omc-17hs19-2004s1", vendor: "StepperOnline", resistance: 1.4, inductance: 0.003, holdingTorque: 0.59, maxCurrent: 2, stepsPerRev: 200 },
 	{ id: "omc-17hs19-2004s1-h", vendor: "StepperOnline", resistance: 1.5, inductance: 0.003, holdingTorque: 0.59, maxCurrent: 2, stepsPerRev: 200 },
-	{ id: "omc-17hs19-2504s-h", vendor: "StepperOnline", resistance: 1.1, inductance: 0.0016, holdingTorque: 0.55, maxCurrent: 2.5, stepsPerRev: 200 },
+	{ id: "omc-17hs19-2504s-e1024-v1", vendor: "StepperOnline", resistance: 1.5, inductance: 0.0017, holdingTorque: 0.55, maxCurrent: 2.5, stepsPerRev: 200 },
+	{ id: "omc-17hs19-2504s-h", vendor: "StepperOnline", resistance: 1.25, inductance: 0.0017, holdingTorque: 0.55, maxCurrent: 2.5, stepsPerRev: 200 },
+	{ id: "omc-17hs19-2504s-h-v1", vendor: "StepperOnline", resistance: 1.1, inductance: 0.0016, holdingTorque: 0.55, maxCurrent: 2.5, stepsPerRev: 200 },
 	{ id: "omc-17hs24-2104s", vendor: "StepperOnline", resistance: 1.6, inductance: 0.003, holdingTorque: 0.65, maxCurrent: 2.1, stepsPerRev: 200 },
 	{ id: "omc-17me15-1504s", vendor: "StepperOnline", resistance: 2, inductance: 0.0052, holdingTorque: 0.3, maxCurrent: 1.5, stepsPerRev: 400 },
 	{ id: "th3d-nema17-pancake", vendor: "TH3D", resistance: 4.1, inductance: 0.0041, holdingTorque: 0.13, maxCurrent: 1, stepsPerRev: 200 },
@@ -216,6 +222,7 @@ export const MOTOR_DATABASE: ReadonlyArray<MotorSpec> = [
 	{ id: "tmc-qsh4218-47-28-040", vendor: "Trinamic", resistance: 0.5, inductance: 0.0006, holdingTorque: 0.4, maxCurrent: 2.8, stepsPerRev: 200 },
 	{ id: "tmc-qsh4218-51-10-049", vendor: "Trinamic", resistance: 5, inductance: 0.008, holdingTorque: 0.49, maxCurrent: 1, stepsPerRev: 200 },
 	{ id: "tronxy-42SHDC4080Z1-25B", vendor: "Tronxy", resistance: 1.5, inductance: 0.0028, holdingTorque: 0.4, maxCurrent: 1.68, stepsPerRev: 200 },
+	{ id: "tronxy-sl42sth34-1504a", vendor: "Tronxy", resistance: 1.5, inductance: 0.0018, holdingTorque: 0.26, maxCurrent: 1.5, stepsPerRev: 200 },
 	{ id: "tronxy-SL42STH40-1684A", vendor: "Tronxy", resistance: 1.2, inductance: 0.0022, holdingTorque: 0.38, maxCurrent: 1.7, stepsPerRev: 200 },
 	{ id: "usongshine-17hs4023", vendor: "Usongshine", resistance: 4, inductance: 0.0032, holdingTorque: 0.14, maxCurrent: 0.7, stepsPerRev: 200 },
 	{ id: "usongshine-17hs4401", vendor: "Usongshine", resistance: 2.4, inductance: 0.0037, holdingTorque: 0.42, maxCurrent: 1.5, stepsPerRev: 200 },
